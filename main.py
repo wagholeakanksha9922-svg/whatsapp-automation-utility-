@@ -1,9 +1,10 @@
-﻿import pandas as pd
+
+import pandas as pd
 
 def main():
     print("MAIN FUNCTION STARTED")
 
-    file_path = "input/contacts.xlsx"
+    file_path = "contacts.xlsx"
     df = pd.read_excel(file_path)
     df.columns = df.columns.str.strip().str.lower()
 
@@ -23,6 +24,7 @@ def main():
         print("Message:", message)
         print("Attachment:", attachment)
         print("Status: PREVIEW ONLY - NOT SENT")
+
 
 if __name__ == "__main__":
     main()
